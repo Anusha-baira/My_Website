@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    background: #0d1117;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: #b30b0b;
+    color: #ccc;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+}
+
+/* ABOUT */
+.about {
+    background: #eee;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.box {
+    background: #ddd;
+    padding: 40px;
+    width: 250px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 800px;
+    margin: auto;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #999;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #ddd;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: #0d1117;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
